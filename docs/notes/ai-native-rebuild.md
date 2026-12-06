@@ -26,6 +26,8 @@ Cloudflare Pages の Git 連携は、main 以外のブランチもプレビュ�
 
 ## 推す案: A（ブランチと PR）
 
+> [blog-renewal.md](./blog-renewal.md) で変更: 記事の正を vault の `blogs/` に置き、同期スクリプトで公開記事を取り込んで Cloudflare Workers で配る形にした。
+
 承認がマージ 1 回で済み、プレビューは今の Cloudflare Pages の機能だけで出る。bot に main へ書く権限も、マージの権限も渡さなくてよい。Linear から見たいときは、shouka と同じく PR をイシューに付ければ足りる（D のように Linear から承認する仕組みは、A で回してみて不便だったら足す）。
 
 流れ:
@@ -47,6 +49,8 @@ Cloudflare Pages の Git 連携は、main 以外のブランチもプレビュ�
 - **本人の Obsidian との共存**: bot の PR がマージされると main が進む。Shell Commands の push の前に `git pull --rebase` を入れる
 
 ## 部品ごとの流用
+
+> [blog-renewal.md](./blog-renewal.md) で変更: `products`・`about`・Panda CSS・Ark UI・pagefind は流用せず外し、記事だけのビューワーに絞った。
 
 | 部品 | 判断 | 理由 |
 |---|---|---|
